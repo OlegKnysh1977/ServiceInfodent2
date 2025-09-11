@@ -1,7 +1,7 @@
-import os
-from dotenv import load_dotenv
+# import os
+# from dotenv import load_dotenv
 
-env_path = os.path.join(os.path.dirname(__file__), '.env')
-load_dotenv(env_path)
+# env_path = os.path.join(os.path.dirname(__file__), '.env')
+# load_dotenv(env_path)
 
-INFODENT_CENTRAL = os.getenv("infodent.central", "")
+# INFODENT_CENTRAL = os.getenv("infodent.central", "")

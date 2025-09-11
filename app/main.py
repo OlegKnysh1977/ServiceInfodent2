@@ -8,4 +8,4 @@ if __name__ == "__main__":
     load_dotenv(env_path)
 
     app = Application()
-    app.print()
+    app.test()
